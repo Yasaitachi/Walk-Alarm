@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.WalkAlarm" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#43BBD0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#43BBD0</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:colorAccent">#43BBD0</item>
+        <item name="android:statusBarColor">#43BBD0</item>
+        <item name="android:navigationBarColor">#F1F4F6</item>
+
+    </style>
+
+</resources>
